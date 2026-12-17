@@ -17,8 +17,8 @@
       type="font/woff2"
       crossorigin
     />
-    <script type="module" crossorigin src="./assets/index-DOHNx9cq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-vjEPYTRJ.css">
+    <script type="module" crossorigin src="./assets/index-Ml5IS0EG.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DOIQdTkg.css">
   </head>
   <body id="top">
     <a class="skip" href="#how">Перейти к примерам</a>
@@ -361,26 +361,26 @@
           <div class="phones">
             <img class="cloud" loading="lazy" src="./images/cloud.svg" alt="" />
             <button
-              class="phone"
+              class="phone left-phone"
               data-screen="home"
               aria-label="Показать главный экран"
             >
               <img src="./images/home.svg" alt="" loading="lazy" />
             </button>
             <button
-              class="phone"
-              data-screen="comment"
-              aria-label="Показать разбор комментария"
-            >
-              <img src="./images/comment.svg" alt="" loading="lazy" />
-            </button>
-            <button
-              class="phone"
+              class="phone main-phone"
               data-screen="photo"
               aria-label="Показать проверку фото"
               disabled
             >
               <img src="./images/photo.svg" alt="" loading="lazy" />
+            </button>
+            <button
+              class="phone right-phone"
+              data-screen="comment"
+              aria-label="Показать разбор комментария"
+            >
+              <img src="./images/comment.svg" alt="" loading="lazy" />
             </button>
             <button
               class="hotspot back"
@@ -549,18 +549,53 @@
     <dialog id="download" aria-labelledby="download-title">
       <button class="close" aria-label="Закрыть окно"></button>
       <h2 id="download-title">6 стикеров для чата</h2>
-      <p>Наведите камеру телефона на QR-код</p>
-      <img class="qr-helper" src="./images/qrFriend.svg" alt="" />
+      <div class="handoff">
+        <p>Откройте на телефоне по QR-коду</p>
+        <img class="qr-helper" src="./images/qrFriend.svg" alt="" />
+        <a
+          class="qr"
+          href="https://ae-edu.github.io/smotri-shire-landing/#download"
+          aria-label="Открыть выбор стикеров на сайте"
+          ><img src="./images/qr.svg" alt="QR-код для скачивания стикеров"
+        /></a>
+      </div>
+      <img class="download-buddy" src="./images/qrFriend.svg" alt="" />
+      <div class="packs">
+        <a
+          class="button dark"
+          href="./stickers-telegram.zip"
+          download="smotri-shire-telegram.zip"
+          ><img src="./images/download.svg" alt="" />Скачать для Telegram</a
+        >
+        <a
+          class="button dark"
+          href="./stickers-max.zip"
+          download="smotri-shire-max.zip"
+          ><img src="./images/download.svg" alt="" />Скачать для MAX</a
+        >
+      </div>
+      <p class="pack-help">
+        В каждом ZIP — 6 анимированных стикеров. Распакуйте архив и добавьте
+        файлы TGS через бота в
+        <a
+          href="https://t.me/Stickers"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Telegram</a
+        >
+        или
+        <a
+          href="https://max.ru/stickers"
+          target="_blank"
+          rel="noopener noreferrer"
+          >MAX</a
+        >.
+      </p>
       <a
-        class="qr"
-        href="https://smotri-shire-stickers.pottedcord32.chatgpt.site/stickers.zip"
-        ><img src="./images/qr.svg" alt="Скачать архив стикеров по QR-коду"
-      /></a>
-      <a
-        class="button dark"
+        class="static-pack"
         href="./stickers.zip"
         download="smotri-shire-stickers.zip"
-        ><img src="./images/download.svg" alt="" />Скачать набор</a
+        >Скачать без анимации · PNG</a
       >
     </dialog>
   </body>
