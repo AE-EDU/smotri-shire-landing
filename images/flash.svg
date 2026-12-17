@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="800" viewBox="0 0 1440 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#159;&#208;&#181;&#209;&#128;&#208;&#181;&#208;&#187;&#208;&#184;&#208;&#178; 05 &#194;&#183; &#209;&#129;&#208;&#178;&#208;&#181;&#209;&#130; &#209;&#131; &#208;&#191;&#208;&#181;&#209;&#128;&#208;&#178;&#208;&#190;&#208;&#179;&#208;&#190; &#209;&#132;&#208;&#190;&#209;&#130;&#208;&#190;" clip-path="url(#clip0_0_13317)">
+<ellipse id="&#208;&#145;&#208;&#187;&#208;&#184;&#208;&#186; &#208;&#189;&#208;&#176; &#208;&#180;&#208;&#184;&#208;&#176;&#208;&#179;&#208;&#190;&#208;&#189;&#208;&#176;&#208;&#187;&#208;&#184;" opacity="0.03" cx="110.389" cy="756.023" rx="395" ry="80" transform="rotate(-18 110.389 756.023)" fill="url(#paint0_radial_0_13317)"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_13317" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110.389 756.023) scale(395 80)">
+<stop stop-color="#FFCFA1" stop-opacity="0.67"/>
+<stop offset="0.4" stop-color="#FFCFA1" stop-opacity="0.43"/>
+<stop offset="0.78" stop-color="#FFCFA1" stop-opacity="0.09"/>
+<stop offset="1" stop-color="#FFCFA1" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_0_13317">
+<rect width="1440" height="800" fill="white"/>
+</clipPath>
+</defs>
+</svg>

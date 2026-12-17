@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Смотри шире — ИИ-помощник для детей и родителей</title>
+    <meta
+      name="description"
+      content="Проверь фото на личные данные до публикации. Вместе с Варей узнай, как заметить лишнее в кадре и обсудить комментарий с родителями."
+    />
+    <meta name="theme-color" content="#bdbaff" />
+    <link rel="icon" href="./images/eyes.svg" />
+    <link
+      rel="preload"
+      href="./fonts/golos-text-cyrillic-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script type="module" crossorigin src="./assets/index-DOHNx9cq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-vjEPYTRJ.css">
+  </head>
+  <body id="top">
+    <a class="skip" href="#how">Перейти к примерам</a>
+    <div class="page">
+      <div class="light" aria-hidden="true"><div class="ribbon"></div></div>
+      <header class="header wrap">
+        <a class="brand" href="#top" aria-label="Смотри шире — в начало"
+          >Смотри<br />шире<img src="./images/logo.svg" alt=""
+        /></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav">
+          Меню
+        </button>
+        <nav id="nav" aria-label="Основное меню">
+          <a href="#how">Как это работает</a>
+          <a href="#questions">Вопросы родителей</a>
+          <a href="#stickers">Стикеры</a>
+        </nav>
+      </header>
+      <main>
+        <section class="hero wrap" aria-labelledby="title">
+          <div class="intro">
+            <p>ИИ-помощник «Смотри шире»</p>
+            <h1 id="title">
+              Проверь фото<br />на личные данные<br />до публикации
+            </h1>
+            <p>
+              Помогает детям 7–14 лет замечать на фото адреса и номера
+              телефонов. Ребёнок сам решает, что скрыть.
+            </p>
+            <button
+              class="button launch"
+              data-dialog="signup"
+              aria-haspopup="dialog"
+            >
+              Узнать о запуске
+            </button>
+          </div>
+          <figure class="check" data-step="initial">
+            <div class="snapshot">
+              <img
+                class="portrait"
+                src="./images/portrait.png"
+                alt="Варя с собакой. Справа внизу лежит конверт с запиской от мамы."
+                width="628"
+                height="581"
+                fetchpriority="high"
+              />
+              <img
+                class="retouched"
+                src="./images/hidden.png"
+                alt=""
+                width="628"
+                height="581"
+              />
+              <img class="rim" src="./images/outline.svg" alt="" />
+              <img class="shine" src="./images/shine.svg" alt="" />
+              <span class="helper" aria-hidden="true"
+                ><img src="./images/helper.svg" width="253" height="153" alt=""
+              /></span>
+              <span class="highlight"></span>
+              <span class="note" role="status"></span>
+              <button
+                type="button"
+                class="photo-hit"
+                aria-label="Проверить селфи Вари"
+                tabindex="-1"
+              ></button>
+            </div>
+            <figcaption>
+              <span
+                >Хотели сделать селфи вдвоём,<br />а он полез носом в
+                камеру!</span
+              >
+              <div class="decisions">
+                <button class="button" data-choice="check">
+                  Проверить фото
+                </button>
+                <button class="button" data-choice="hide" hidden>
+                  Скрыть номер
+                </button>
+                <button class="button" data-choice="keep" hidden>
+                  Оставить как есть
+                </button>
+                <button class="button" data-choice="reset" hidden>
+                  Посмотреть ещё раз
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section
+          id="how"
+          class="award wrap"
+          aria-labelledby="award-title"
+          data-step="0"
+        >
+          <figure class="diploma">
+            <div class="award-photo">
+              <img
+                loading="lazy"
+                src="./images/award.png"
+                alt="Варя показывает грамоту за второе место в конкурсе рисунка"
+                width="684"
+                height="403"
+              />
+            </div>
+            <figcaption>Мам, я второе место заняла!</figcaption>
+          </figure>
+          <div class="award-copy">
+            <p class="byline">
+              <img loading="lazy" src="./images/eyes.svg" alt="" />ИИ-помощник
+            </p>
+            <div aria-live="polite" aria-atomic="true">
+              <h2 id="award-title">А что ещё<br />попало в кадр?</h2>
+              <p>
+                Варя заняла второе место на конкурсе рисунка и хочет показать
+                грамоту друзьям. Что ещё они увидят на фото?
+              </p>
+            </div>
+            <button class="button">Что заметил помощник?</button>
+          </div>
+        </section>
+        <section class="family wrap" aria-labelledby="family-title">
+          <div class="family-copy">
+            <p class="byline">После публикации</p>
+            <h2 id="family-title">
+              Посмотри<br />со мной<img
+                loading="lazy"
+                src="./images/buddy.svg"
+                alt=""
+              />
+            </h2>
+            <p>Варя сама решает, показать ли маме комментарий Артёма.</p>
+          </div>
+          <div class="chat" aria-live="polite">
+            <div class="before">
+              <div class="message stranger">
+                <b class="initial">А</b>
+                <b>Артём</b><span>под фото Вари</span>
+                <p>
+                  А я вчера дракона нарисовал!<br />Дашь номер? Я тебе фотку
+                  скину.
+                </p>
+                <div class="thumbnail">
+                  <img
+                    loading="lazy"
+                    src="./images/award.png"
+                    alt="Грамота с закрытым названием школы"
+                  />
+                </div>
+              </div>
+              <p class="divider">Личный чат с мамой</p>
+              <div class="message outgoing">
+                <b>Варя</b>
+                <p>Мам, ты тут? Мне под фото написали.</p>
+              </div>
+              <div class="message incoming">
+                <b>Мама</b>
+                <p>Я тут. Покажешь, что тебе написали?</p>
+              </div>
+            </div>
+            <div class="after" hidden>
+              <p class="divider">Личный чат с мамой</p>
+              <div class="message outgoing">
+                <b>Варя</b>
+                <p>Мам, я Артёма не знаю. Что ответить?</p>
+                <blockquote>
+                  <b>Артём</b>А я вчера дракона нарисовал! Дашь номер?<br />Я
+                  тебе фотку скину.
+                </blockquote>
+              </div>
+              <div class="message incoming">
+                <b>Мама</b>
+                <p>А ты хочешь давать ему свой номер?</p>
+              </div>
+              <div class="message outgoing">
+                <b>Варя</b>
+                <p>Нет. Попрошу прислать рисунок прямо сюда, под фото.</p>
+              </div>
+            </div>
+          </div>
+          <button class="button">Показать маме</button>
+        </section>
+        <section class="sport wrap" aria-labelledby="sport-title" data-step="0">
+          <figure class="selfie">
+            <div>
+              <img
+                src="./images/court.png"
+                loading="lazy"
+                alt="Селфи Вари и Сони на теннисном корте"
+              />
+            </div>
+            <figcaption>Мы с Соней после тренировки</figcaption>
+          </figure>
+          <div class="sport-head" id="sport-title" aria-live="polite">
+            <p class="byline">
+              <img loading="lazy" src="./images/eyes.svg" alt="" /><span
+                >ИИ-помощник</span
+              >
+            </p>
+            <h2>А Соня не против?</h2>
+          </div>
+          <div class="exchange" aria-live="polite">
+            <div class="message">
+              <b>Варя</b>
+              <p>
+                У нас рекорд! Десять раз подряд через сетку. Хочу выложить
+                селфи.
+              </p>
+            </div>
+            <div class="message">
+              <b>ИИ-помощник</b>
+              <p>На фото вы обе. Спроси Соню, можно ли его выложить.</p>
+            </div>
+            <p class="post" hidden>
+              «Мы сегодня на тренировке десять раз подряд перекинули мяч через
+              сетку! Наш новый рекорд!»
+            </p>
+          </div>
+          <button class="button">Спросить Соню</button>
+        </section>
+        <section class="faq wrap" id="questions" aria-labelledby="faq-title">
+          <h2 id="faq-title">
+            Вопросы родителей<img
+              loading="lazy"
+              src="./images/faqBuddy.svg"
+              alt=""
+            />
+          </h2>
+          <details name="faq" open>
+            <summary>
+              Я вижу фото сына уже в ленте. Как помочь ему раньше?
+            </summary>
+            <p>
+              Перед публикацией сын может проверить снимок. На фото с собакой
+              помощник заметит номер телефона в записке от мамы. Сын сам решит,
+              скрыть его или оставить.
+            </p>
+          </details>
+          <details name="faq">
+            <summary>
+              Чтобы помочь дочке с ответом, мне придётся читать весь чат?
+            </summary>
+            <p>
+              Дочка сама выбирает, какой комментарий вам показать. Вы увидите
+              только его и сможете вместе обсудить ответ.
+            </p>
+          </details>
+          <details name="faq">
+            <summary>А если это я хочу выложить наше с ребёнком фото?</summary>
+            <p>
+              Покажите ребёнку снимок. «Мне нравится, как мы тут получились.
+              Можно выложить у меня на странице или оставим для себя?»
+            </p>
+          </details>
+          <details name="faq">
+            <summary>
+              У нас уже стоит родительский контроль. Зачем ещё помощник?
+            </summary>
+            <p>
+              Родительский контроль помогает ограничить время в соцсетях. А
+              «Смотри шире» подскажет сыну, что на его фото виден номер машины,
+              и предложит его скрыть.
+            </p>
+          </details>
+        </section>
+        <section
+          class="stories wrap"
+          id="stories"
+          aria-labelledby="stories-title"
+        >
+          <h2 id="stories-title">Что родители замечают в кадре?</h2>
+          <p>Две истории из интервью с мамами</p>
+          <div class="columns">
+            <article>
+              <img
+                src="./images/edit.svg"
+                width="512"
+                height="260"
+                loading="lazy"
+                alt="Мама и дочь вместе монтируют видео"
+              />
+              <h3>Пока идёт монтаж</h3>
+              <p>
+                Дочь показывала маме черновики своих видео. Пока шёл монтаж,
+                мама могла подсказать, что лучше убрать из кадра.
+              </p>
+              <blockquote>
+                «Людей очень много,<br />и это может завируситься»
+              </blockquote>
+            </article>
+            <article>
+              <img
+                src="./images/car.svg"
+                width="512"
+                height="260"
+                loading="lazy"
+                alt="Мальчик снимает ролик у машины. Помощник замечает номер."
+              />
+              <h3>Ролик уже в ленте</h3>
+              <p>
+                Сын снимал, как достаёт газировку из багажника. Когда он выложил
+                ролик, родители заметили в кадре номер машины.
+              </p>
+              <blockquote>
+                «Мы не попросили удалить, но мы сказали, что так лучше не
+                делать»
+              </blockquote>
+            </article>
+          </div>
+        </section>
+        <section
+          class="demo wrap"
+          data-screen="photo"
+          aria-labelledby="demo-title"
+        >
+          <div class="demo-copy">
+            <div aria-live="polite">
+              <h2 id="demo-title">
+                <span>Просто фото<br />кота?</span
+                ><img src="./images/smallBuddy.svg" alt="" loading="lazy" />
+              </h2>
+              <p>
+                На жетоне виден номер телефона. Помощник предложит скрыть цифры
+                перед публикацией.
+              </p>
+            </div>
+            <div class="tabs" role="group" aria-label="Разделы приложения">
+              <button class="button" data-screen="home" aria-pressed="false">
+                Главная
+              </button>
+              <button class="button" data-screen="photo" aria-pressed="true">
+                Фото
+              </button>
+              <button class="button" data-screen="comment" aria-pressed="false">
+                Комментарий
+              </button>
+            </div>
+          </div>
+          <div class="phones">
+            <img class="cloud" loading="lazy" src="./images/cloud.svg" alt="" />
+            <button
+              class="phone"
+              data-screen="home"
+              aria-label="Показать главный экран"
+            >
+              <img src="./images/home.svg" alt="" loading="lazy" />
+            </button>
+            <button
+              class="phone"
+              data-screen="comment"
+              aria-label="Показать разбор комментария"
+            >
+              <img src="./images/comment.svg" alt="" loading="lazy" />
+            </button>
+            <button
+              class="phone"
+              data-screen="photo"
+              aria-label="Показать проверку фото"
+              disabled
+            >
+              <img src="./images/photo.svg" alt="" loading="lazy" />
+            </button>
+            <button
+              class="hotspot back"
+              aria-label="Назад на главный экран"
+              data-screen="home"
+            ></button>
+            <button
+              class="hotspot select-photo"
+              aria-label="Выбрать фото"
+              data-screen="photo"
+            ></button>
+            <button
+              class="hotspot select-comment"
+              aria-label="Разобрать комментарий"
+              data-screen="comment"
+            ></button>
+            <img
+              class="connector"
+              loading="lazy"
+              src="./images/connector.svg"
+              alt=""
+            />
+            <img
+              class="tag"
+              loading="lazy"
+              src="./images/tag.svg"
+              alt="Жетон кота с номером телефона"
+            />
+            <img
+              class="reply"
+              loading="lazy"
+              src="./images/reply.svg"
+              alt="Спасибо! Катаюсь с друзьями"
+            />
+          </div>
+        </section>
+        <section
+          id="stickers"
+          class="stickers"
+          aria-labelledby="stickers-title"
+        >
+          <h2 id="stickers-title">Стикеры для семейного чата</h2>
+          <div
+            class="carousel"
+            aria-label="Стикеры"
+            role="group"
+            aria-roledescription="Карусель"
+          >
+            <button
+              class="slide-control prev"
+              data-dir="-1"
+              aria-label="Предыдущий стикер"
+            >
+              <img src="./images/left.svg" alt="" loading="lazy" />
+            </button>
+            <button class="side" data-dir="-1" tabindex="-1" aria-label="Назад">
+              <img src="./images/mono6.svg" alt="" loading="lazy" />
+            </button>
+            <button
+              class="slide"
+              aria-label="1 из 6. Можно выложить? Повторить жест"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              <img
+                src="./images/sticker1.svg"
+                alt="1 из 6. Можно выложить?"
+                loading="lazy"
+              />
+            </button>
+            <button class="side" data-dir="1" tabindex="-1" aria-label="Дальше">
+              <img src="./images/mono2.svg" alt="" loading="lazy" />
+            </button>
+            <button
+              class="slide-control next"
+              data-dir="1"
+              aria-label="Следующий стикер"
+            >
+              <img src="./images/right.svg" alt="" loading="lazy" />
+            </button>
+          </div>
+          <button
+            class="button dark"
+            data-dialog="download"
+            aria-haspopup="dialog"
+          >
+            Забрать все 6 стикеров
+          </button>
+          <a class="mascot" href="#top" aria-label="К началу страницы"
+            ><img
+              src="./images/peek.svg"
+              width="396"
+              height="201"
+              loading="lazy"
+              alt=""
+          /></a>
+        </section>
+      </main>
+      <footer>
+        <div class="wrap">
+          <a class="brand" href="#top" aria-label="Смотри шире — в начало"
+            >Смотри<br />шире<img src="./images/logoLight.svg" alt=""
+          /></a>
+          <div class="footer-main">
+            <p>
+              ИИ-помощник по цифровой безопасности <br />для детей и родителей
+            </p>
+            <nav aria-label="Меню в подвале">
+              <a href="#how">Как это работает</a>
+              <a href="#questions">Вопросы родителей</a>
+              <a href="#stories">Истории из интервью</a>
+              <a
+                href="https://dzen.ru/id/6ad5a9a35dd01a7e037fd836"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Читать в Дзене <span>↗</span></a
+              >
+            </nav>
+          </div>
+          <div class="footer-end">
+            <p>Смотри шире, 2026</p>
+            <a href="#top">Наверх ↑</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <dialog id="signup" aria-labelledby="launch-title">
+      <button class="close" aria-label="Закрыть форму"></button>
+      <div class="signup-body">
+        <form novalidate>
+          <div class="brand">
+            Смотри<br />шире<img src="./images/logo.svg" alt="" />
+          </div>
+          <h2 id="launch-title">Узнать о запуске</h2>
+          <p>
+            Оставьте номер телефона. Мы сообщим, когда приложение станет
+            доступно.
+          </p>
+          <label for="phone">Номер телефона</label>
+          <div class="field">
+            <span>+7</span
+            ><input
+              id="phone"
+              type="tel"
+              inputmode="tel"
+              autocomplete="off"
+              placeholder="(000) 000 00 00"
+              aria-describedby="hint"
+              required
+              autofocus
+            />
+          </div>
+          <small id="hint" role="status"
+            >Демоверсия. Номер не сохраняется.</small
+          >
+          <button type="submit" class="button">Сообщить мне о запуске</button>
+        </form>
+        <div class="thanks" hidden>
+          <img src="./images/smile.svg" alt="" />
+          <h2 id="thanks-title" tabindex="-1">Спасибо!</h2>
+          <p>Сообщим о запуске «Смотри шире» по указанному номеру.</p>
+          <small>Демоверсия. Заявка не отправлена.</small>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="download" aria-labelledby="download-title">
+      <button class="close" aria-label="Закрыть окно"></button>
+      <h2 id="download-title">6 стикеров для чата</h2>
+      <p>Наведите камеру телефона на QR-код</p>
+      <img class="qr-helper" src="./images/qrFriend.svg" alt="" />
+      <a
+        class="qr"
+        href="https://smotri-shire-stickers.pottedcord32.chatgpt.site/stickers.zip"
+        ><img src="./images/qr.svg" alt="Скачать архив стикеров по QR-коду"
+      /></a>
+      <a
+        class="button dark"
+        href="./stickers.zip"
+        download="smotri-shire-stickers.zip"
+        ><img src="./images/download.svg" alt="" />Скачать набор</a
+      >
+    </dialog>
+  </body>
+</html>
