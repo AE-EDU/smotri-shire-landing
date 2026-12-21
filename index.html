@@ -8,7 +8,7 @@
       name="description"
       content="Проверь фото на личные данные до публикации. Вместе с Варей узнай, как заметить лишнее в кадре и обсудить комментарий с родителями."
     />
-    <meta name="theme-color" content="#bdbaff" />
+    <meta name="theme-color" content="#f0efff" />
     <link rel="icon" href="./images/eyes.svg" />
     <link
       rel="preload"
@@ -17,20 +17,17 @@
       type="font/woff2"
       crossorigin
     />
-    <script type="module" crossorigin src="./assets/index-DqCfnl-6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-OP7zRKzt.css">
+    <script type="module" crossorigin src="./assets/index-s9anoRUX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DnsQoSJn.css">
   </head>
   <body id="top">
     <a class="skip" href="#how">Перейти к примерам</a>
     <div class="page">
-      <div class="light" aria-hidden="true"><div class="ribbon"></div></div>
+      <div class="light" aria-hidden="true"></div>
       <header class="header wrap">
         <a class="brand" href="#top" aria-label="Смотри шире — в начало"
-          >Смотри<br />шире<img src="./images/logo.svg" alt=""
-        /></a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="nav">
-          Меню
-        </button>
+          >Смотри<br />шире<span class="brand-mark" aria-hidden="true"></span
+        ></a>
         <nav id="nav" aria-label="Основное меню">
           <a href="#how">Как это работает</a>
           <a href="#questions">Вопросы родителей</a>
@@ -60,20 +57,19 @@
             <div class="snapshot">
               <img
                 class="portrait"
-                src="./images/portrait.png"
+                src="./images/hero-photo.webp"
                 alt="Варя с собакой. Справа внизу лежит конверт с запиской от мамы."
-                width="628"
-                height="581"
+                width="1216"
+                height="1088"
                 fetchpriority="high"
               />
               <img
                 class="retouched"
-                src="./images/hidden.png"
+                src="./images/hero-private.webp"
                 alt=""
-                width="628"
-                height="581"
+                width="1216"
+                height="1088"
               />
-              <img class="rim" src="./images/outline.svg" alt="" />
               <img class="shine" src="./images/shine.svg" alt="" />
               <span class="helper" aria-hidden="true"
                 ><img src="./images/helper.svg" width="253" height="153" alt=""
@@ -119,10 +115,10 @@
             <div class="award-photo">
               <img
                 loading="lazy"
-                src="./images/award.png"
+                src="./images/award.webp"
                 alt="Варя показывает грамоту за второе место в конкурсе рисунка"
-                width="684"
-                height="403"
+                width="1368"
+                height="805"
               />
             </div>
             <figcaption>Мам, я второе место заняла!</figcaption>
@@ -165,7 +161,7 @@
                 <div class="thumbnail">
                   <img
                     loading="lazy"
-                    src="./images/award.png"
+                    src="./images/award.webp"
                     alt="Грамота с закрытым названием школы"
                   />
                 </div>
@@ -186,8 +182,8 @@
                 <b>Варя</b>
                 <p>Мам, я Артёма не знаю. Что ответить?</p>
                 <blockquote>
-                  <b>Артём</b>А я вчера дракона нарисовал! Дашь номер?<br />Я
-                  тебе фотку скину.
+                  <b>Артём</b>А я вчера дракона нарисовал! Дашь номер?<br />
+                  Я тебе фотку скину.
                 </blockquote>
               </div>
               <div class="message incoming">
@@ -225,13 +221,16 @@
             <div class="message">
               <b>Варя</b>
               <p>
-                У нас рекорд! Десять раз подряд через сетку. Хочу выложить
-                селфи.
+                Мы отбили мяч 10 раз подряд!<br />
+                Наш рекорд! Хочу выложить селфи.
               </p>
             </div>
             <div class="message">
               <b>ИИ-помощник</b>
-              <p>На фото вы обе. Спроси Соню, можно ли его выложить.</p>
+              <p>
+                Класс, Варя! Спросим у Сони,<br />
+                можно ли выложить ваше селфи?
+              </p>
             </div>
             <p class="post" hidden>
               «Мы сегодня на тренировке десять раз подряд перекинули мяч через
@@ -307,21 +306,28 @@
                 мама могла подсказать, что лучше убрать из кадра.
               </p>
               <blockquote>
-                «Людей очень много,<br />и это может завируситься»
+                «Людей очень много,<br />
+                и это может завируситься»
               </blockquote>
             </article>
             <article>
-              <img
-                src="./images/car.svg"
-                width="512"
-                height="260"
-                loading="lazy"
-                alt="Мальчик снимает ролик у машины. Помощник замечает номер."
-              />
+              <picture>
+                <source
+                  media="(max-width: 760px)"
+                  srcset="images/trunk-mobile.png"
+                />
+                <img
+                  src="./images/trunk.svg"
+                  width="512"
+                  height="261"
+                  loading="lazy"
+                  alt="Мальчик снимает ролик у машины. Помощник замечает номер."
+                />
+              </picture>
               <h3>Ролик уже в ленте</h3>
               <p>
                 Сын снимал, как достаёт газировку из багажника. Когда он выложил
-                ролик, родители заметили в кадре номер машины.
+                ролик, родители заметили в кадре номер машины.
               </p>
               <blockquote>
                 «Мы не попросили удалить, но мы сказали, что так лучше не
@@ -482,8 +488,8 @@
       <footer>
         <div class="wrap">
           <a class="brand" href="#top" aria-label="Смотри шире — в начало"
-            >Смотри<br />шире<img src="./images/logoLight.svg" alt=""
-          /></a>
+            >Смотри<br />шире<span class="brand-mark" aria-hidden="true"></span
+          ></a>
           <div class="footer-main">
             <p>
               ИИ-помощник по цифровой безопасности <br />для детей и родителей
@@ -507,17 +513,42 @@
         </div>
       </footer>
     </div>
+    <dialog id="preview" aria-labelledby="preview-title">
+      <button class="close" aria-label="Закрыть окно"></button>
+      <h2 id="preview-title" tabindex="-1"></h2>
+      <div class="preview-body"></div>
+    </dialog>
+    <template id="sticker-view">
+      <div class="carousel">
+        <button
+          class="slide"
+          aria-live="polite"
+          aria-label="Повторить жест"
+        ></button>
+        <button
+          class="slide-control prev"
+          data-dir="-1"
+          aria-label="Предыдущий стикер"
+        >
+          <img src="./images/left.svg" alt="" />
+        </button>
+        <span aria-live="polite"></span>
+        <button
+          class="slide-control next"
+          data-dir="1"
+          aria-label="Следующий стикер"
+        >
+          <img src="./images/right.svg" alt="" />
+        </button>
+      </div>
+    </template>
     <dialog id="signup" aria-labelledby="launch-title">
       <button class="close" aria-label="Закрыть форму"></button>
       <div class="signup-body">
         <form novalidate>
-          <div class="brand">
-            Смотри<br />шире<img src="./images/logo.svg" alt="" />
-          </div>
-          <h2 id="launch-title">Узнать о запуске</h2>
-          <p>
-            Оставьте номер телефона. Мы сообщим, когда приложение станет
-            доступно.
+          <p id="launch-title">
+            Оставьте номер телефона. Мы сообщим,<br />
+            когда приложение станет доступно.
           </p>
           <label for="phone">Номер телефона</label>
           <div class="field">
@@ -539,9 +570,10 @@
           <button type="submit" class="button">Сообщить мне о запуске</button>
         </form>
         <div class="thanks" hidden>
+          <p id="thanks-title" tabindex="-1">
+            Спасибо! Сообщим о запуске «Смотри шире» по указанному номеру.
+          </p>
           <img src="./images/smile.svg" alt="" />
-          <h2 id="thanks-title" tabindex="-1">Спасибо!</h2>
-          <p>Сообщим о запуске «Смотри шире» по указанному номеру.</p>
           <small>Демоверсия. Заявка не отправлена.</small>
         </div>
       </div>
@@ -549,17 +581,13 @@
     <dialog id="download" aria-labelledby="download-title">
       <button class="close" aria-label="Закрыть окно"></button>
       <h2 id="download-title">6 стикеров для чата</h2>
-      <div class="handoff">
-        <p>Откройте на телефоне по QR-коду</p>
-        <img class="qr-helper" src="./images/qrFriend.svg" alt="" />
-        <a
-          class="qr"
-          href="https://ae-edu.github.io/smotri-shire-landing/#download"
-          aria-label="Открыть выбор стикеров на сайте"
-          ><img src="./images/qr.svg" alt="QR-код для выбора мессенджера"
-        /></a>
-      </div>
-      <img class="download-buddy" src="./images/qrFriend.svg" alt="" />
+      <img
+        class="download-buddy"
+        src="./images/sticker-buddy.svg"
+        width="152"
+        height="72"
+        alt=""
+      />
       <div class="packs">
         <a
           class="button dark"
