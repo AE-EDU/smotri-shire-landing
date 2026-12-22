@@ -41,6 +41,13 @@
         tag.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + counter;
         d.head.appendChild(tag);
 
+        // Count attempts before validation, including Enter. Never pass the field value.
+        d.addEventListener('submit', function (event) {
+          if (event.target.matches('#signup form:not([inert])')) {
+            w.ym(counter, 'reachGoal', 'launch_submit_attempt');
+          }
+        }, true);
+
         // The mobile demo builds its action buttons inside the preview dialog.
         const actions = [
           ['.check .photo-hit, .check [data-choice="check"]', 'photo_check'],
