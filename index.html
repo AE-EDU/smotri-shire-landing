@@ -17,6 +17,51 @@
       type="font/woff2"
       crossorigin
     />
+    <!-- Yandex Metrika: only explicit actions, no form values or session replay. -->
+    <script>
+      (function (w, d) {
+        const counter = 115284116;
+        if (w.location.hostname !== 'ae-edu.github.io' ||
+            !w.location.pathname.startsWith('/smotri-shire-landing/')) return;
+
+        w.ym = w.ym || function () {
+          (w.ym.a = w.ym.a || []).push(arguments);
+        };
+        w.ym.l = Date.now();
+        w.ym(counter, 'init', {
+          webvisor: false,
+          clickmap: false,
+          trackLinks: false,
+          trackHash: false,
+          accurateTrackBounce: true
+        });
+        const tag = d.createElement('script');
+        tag.async = true;
+        tag.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + counter;
+        d.head.appendChild(tag);
+
+        // The mobile demo builds its action buttons inside the preview dialog.
+        const actions = [
+          ['.check .photo-hit, .check [data-choice="check"]', 'photo_check'],
+          ['.check [data-choice="hide"], #preview[data-kind="photo"] .preview-body button.primary', 'phone_hide'],
+          ['.check [data-choice="keep"]', 'phone_keep'],
+          ['[data-dialog="signup"]', 'launch_open'],
+          ['[data-dialog="download"], #preview[data-kind="stickers"] .preview-body button.primary', 'stickers_open'],
+          ['#download a[href^="https://t.me/addstickers/"]', 'stickers_telegram'],
+          ['#download a[href^="https://max.ru/stickerset/"]', 'stickers_max']
+        ];
+        d.addEventListener('click', function (event) {
+          const el = event.target.closest('button, a');
+          if (!el || el.disabled || el.closest('[inert]')) return;
+          const match = actions.find(([selector]) => el.matches(selector));
+          if (match) w.ym(counter, 'reachGoal', match[1]);
+          else if (el.matches('#preview[data-kind="photo"] .preview-body button') &&
+                   el.textContent.trim() === 'Оставить как есть') {
+            w.ym(counter, 'reachGoal', 'phone_keep');
+          }
+        }, true);
+      })(window, document);
+    </script>
     <script type="module" crossorigin src="./assets/index-FvjVRJwi.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Cd_rbkm1.css">
   </head>
