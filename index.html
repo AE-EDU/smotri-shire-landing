@@ -18,6 +18,7 @@
       crossorigin
     />
     <!-- Yandex Metrika: only explicit actions, no form values or session replay. -->
+    <!-- prettier-ignore -->
     <script>
       (function (w, d) {
         const counter = 115284116;
@@ -62,8 +63,8 @@
         }, true);
       })(window, document);
     </script>
-    <script type="module" crossorigin src="./assets/index-FvjVRJwi.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cd_rbkm1.css">
+    <script type="module" crossorigin src="./assets/index-C_bDJU4z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DobCkulF.css">
   </head>
   <body id="top">
     <a class="skip" href="#how">Перейти к примерам</a>
@@ -563,6 +564,7 @@
             <p>Смотри шире, 2026</p>
             <a href="#top">Наверх ↑</a>
           </div>
+          <!-- prettier-ignore -->
           <details style="padding-bottom: 20px; font-size: 14px; line-height: 1.5">
             <summary style="cursor: pointer; width: fit-content">Яндекс Метрика и cookie</summary>
             <p style="margin-top: 8px; max-width: 72ch">
@@ -609,8 +611,8 @@
     <dialog id="signup" aria-labelledby="launch-title">
       <button class="close" aria-label="Закрыть форму"></button>
       <div class="signup-body">
-        <form novalidate>
-          <p id="launch-title">
+        <form novalidate class="ym-disable-submit">
+          <p id="launch-title" tabindex="-1">
             Оставьте номер телефона. Мы сообщим,<br />
             когда приложение станет доступно.
           </p>
@@ -619,13 +621,13 @@
             <span>+7</span
             ><input
               id="phone"
+              class="ym-disable-keys"
               type="tel"
               inputmode="tel"
               autocomplete="off"
               placeholder="(000) 000 00 00"
               aria-describedby="hint"
               required
-              autofocus
             />
           </div>
           <small id="hint" role="status"
